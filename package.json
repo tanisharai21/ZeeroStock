@@ -1,0 +1,19 @@
+{
+  "name": "zeerostock",
+  "version": "1.0.0",
+  "description": "Zeerostock Inventory Search - Full Stack",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "cd client && npm install && npm run build",
+    "install-client": "cd client && npm install",
+    "dev": "node server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
