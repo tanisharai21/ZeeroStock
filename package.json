@@ -5,8 +5,8 @@
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
-    "build": "cd client && npm install && npm run build",
-    "install-client": "cd client && npm install",
+    "build": "npm install --prefix client && npm run build --prefix client",
+    "install-client": "npm install --prefix client",
     "dev": "node server/index.js"
   },
   "dependencies": {
